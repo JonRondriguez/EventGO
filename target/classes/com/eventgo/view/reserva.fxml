@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<HBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.eventgo.controller.ReservaController"
+      prefWidth="1100" prefHeight="720" styleClass="app" stylesheets="@../css/estilos.css">
+
+    <VBox prefWidth="210" minWidth="210" styleClass="side">
+        <Label text="EventGo" styleClass="logo"/>
+        <Button text="Eventos" maxWidth="Infinity" styleClass="nav" onAction="#irEventos"/>
+        <Button fx:id="navNueva" text="Nueva reserva" maxWidth="Infinity" styleClass="nav, nav-activo" onAction="#irNuevaReserva"/>
+        <Button fx:id="navAdministrar" text="Administrar reservas" maxWidth="Infinity" styleClass="nav" onAction="#irAdministrar"/>
+    </VBox>
+
+    <VBox HBox.hgrow="ALWAYS" styleClass="main">
+        <VBox spacing="4">
+            <Label fx:id="lblTitulo" text="Nueva reserva" styleClass="titulo"/>
+            <Label fx:id="lblSubtitulo" text="Revisa el evento e ingresa los datos del cliente."
+                   styleClass="subtitulo"/>
+        </VBox>
+
+        <HBox spacing="20" VBox.vgrow="ALWAYS">
+
+            <VBox prefWidth="290" minWidth="290" maxHeight="-Infinity" styleClass="card">
+                <HBox styleClass="band">
+                    <Label fx:id="lblCategoria" text="Categoría" styleClass="chip, chip-tag"/>
+                </HBox>
+                <VBox spacing="12">
+                    <padding>
+                        <Insets top="16" right="16" bottom="16" left="16"/>
+                    </padding>
+                    <ComboBox fx:id="cbEvento" maxWidth="Infinity" promptText="Selecciona un evento"/>
+                    <Label fx:id="lblNombreEvento" text="Elige un evento" wrapText="true" styleClass="subtitulo-tarjeta"/>
+                    <HBox>
+                        <Label text="Fecha" styleClass="kv-clave"/>
+                        <Region HBox.hgrow="ALWAYS"/>
+                        <Label fx:id="lblFecha" text="-" styleClass="kv-valor"/>
+                    </HBox>
+                    <HBox>
+                        <Label text="Lugar" styleClass="kv-clave"/>
+                        <Region HBox.hgrow="ALWAYS"/>
+                        <Label fx:id="lblLugar" text="-" styleClass="kv-valor"/>
+                    </HBox>
+                    <HBox>
+                        <Label text="Precio por entrada" styleClass="kv-clave"/>
+                        <Region HBox.hgrow="ALWAYS"/>
+                        <Label fx:id="lblPrecio" text="-" styleClass="kv-valor"/>
+                    </HBox>
+                    <HBox alignment="CENTER_LEFT">
+                        <Label text="Disponibilidad" styleClass="kv-clave"/>
+                        <Region HBox.hgrow="ALWAYS"/>
+                        <Label fx:id="lblCupos" text="-" styleClass="chip, chip-ok"/>
+                    </HBox>
+                </VBox>
+            </VBox>
+
+            <VBox HBox.hgrow="ALWAYS" spacing="14" styleClass="card">
+                <padding>
+                    <Insets top="22" right="22" bottom="22" left="22"/>
+                </padding>
+                <Label text="Datos del cliente" styleClass="subtitulo-tarjeta"/>
+
+                <VBox spacing="6">
+                    <Label text="Nombre completo" styleClass="etiqueta-campo"/>
+                    <TextField fx:id="txtNombre" promptText="Ej: María González"/>
+                </VBox>
+
+                <HBox spacing="16">
+                    <VBox spacing="6" HBox.hgrow="ALWAYS">
+                        <Label text="Correo" styleClass="etiqueta-campo"/>
+                        <TextField fx:id="txtCorreo" promptText="nombre@dominio.cl"/>
+                        <Label text="Debe tener formato nombre@dominio" styleClass="hint"/>
+                    </VBox>
+                    <VBox spacing="6" HBox.hgrow="ALWAYS">
+                        <Label text="Teléfono" styleClass="etiqueta-campo"/>
+                        <TextField fx:id="txtTelefono" promptText="+56 9 1234 5678"/>
+                        <Label text="Opcional · 8 a 12 dígitos" styleClass="hint"/>
+                    </VBox>
+                </HBox>
+
+                <VBox spacing="6">
+                    <Label text="Cantidad de entradas" styleClass="etiqueta-campo"/>
+                    <HBox spacing="8">
+                        <Button fx:id="btnMenos" text="−" styleClass="btn-spin" onAction="#onMenos"/>
+                        <TextField fx:id="txtCantidad" prefWidth="72" alignment="CENTER"/>
+                        <Button fx:id="btnMas" text="+" styleClass="btn-spin" onAction="#onMas"/>
+                    </HBox>
+                    <Label fx:id="lblMaximo" text="Máximo -" styleClass="hint"/>
+                </VBox>
+
+                <VBox styleClass="caja-total">
+                    <HBox>
+                        <Label text="Precio unitario" styleClass="kv-clave"/>
+                        <Region HBox.hgrow="ALWAYS"/>
+                        <Label fx:id="lblPrecioUnitario" text="\$0" styleClass="kv-valor"/>
+                    </HBox>
+                    <HBox>
+                        <Label text="Cantidad" styleClass="kv-clave"/>
+                        <Region HBox.hgrow="ALWAYS"/>
+                        <Label fx:id="lblCantidad" text="× 0" styleClass="kv-valor"/>
+                    </HBox>
+                    <HBox alignment="CENTER_LEFT">
+                        <Label text="Total" styleClass="total-texto"/>
+                        <Region HBox.hgrow="ALWAYS"/>
+                        <Label fx:id="lblTotal" text="\$0" styleClass="total-texto"/>
+                    </HBox>
+                </VBox>
+
+                <Label fx:id="lblMensaje" maxWidth="Infinity" wrapText="true"/>
+
+                <Region VBox.vgrow="ALWAYS"/>
+                <HBox spacing="12" alignment="CENTER_RIGHT">
+                    <Button text="Volver" styleClass="btn, btn-sec" onAction="#onVolver"/>
+                    <Button fx:id="btnConfirmar" text="Confirmar reserva" styleClass="btn" defaultButton="true"
+                            onAction="#onConfirmar"/>
+                </HBox>
+            </VBox>
+        </HBox>
+    </VBox>
+</HBox>
