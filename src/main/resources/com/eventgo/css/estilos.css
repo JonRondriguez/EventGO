@@ -1,0 +1,333 @@
+/* ----- Base ----- */
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 14px;
+}
+
+.app {
+    -fx-background-color: #F5F7FB;
+}
+
+/* ----- Menú lateral ----- */
+.side {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: transparent #E2E8F0 transparent transparent;
+    -fx-padding: 24 14 24 14;
+    -fx-spacing: 6;
+}
+
+.logo {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2563EB;
+    -fx-padding: 0 0 18 10;
+}
+
+.nav {
+    -fx-background-color: transparent;
+    -fx-text-fill: #475569;
+    -fx-font-size: 14px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 11 12 11 12;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.nav:hover {
+    -fx-background-color: #F1F5F9;
+}
+
+.nav-activo {
+    -fx-background-color: #EAF0FF;
+    -fx-text-fill: #1D4ED8;
+    -fx-font-weight: bold;
+}
+
+.nav-activo:hover {
+    -fx-background-color: #EAF0FF;
+}
+
+/* ----- Contenido ----- */
+.main {
+    -fx-padding: 28 32 28 32;
+    -fx-spacing: 20;
+}
+
+.titulo {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1E293B;
+}
+
+.subtitulo {
+    -fx-text-fill: #64748B;
+}
+
+.subtitulo-tarjeta {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1E293B;
+}
+
+.card {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E2E8F0;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+}
+
+.etiqueta-campo {
+    -fx-font-weight: bold;
+    -fx-text-fill: #1E293B;
+}
+
+.hint {
+    -fx-font-size: 12px;
+    -fx-text-fill: #64748B;
+}
+
+.negrita {
+    -fx-font-weight: bold;
+    -fx-text-fill: #1E293B;
+}
+
+.kv-clave {
+    -fx-text-fill: #64748B;
+}
+
+.kv-valor {
+    -fx-text-fill: #1E293B;
+    -fx-font-weight: bold;
+}
+
+.band {
+    -fx-background-color: #DBEAFE;
+    -fx-background-radius: 12 12 0 0;
+    -fx-padding: 16;
+}
+
+/* ----- Chips (etiquetas redondeadas) ----- */
+.chip {
+    -fx-padding: 3 10 3 10;
+    -fx-background-radius: 99;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.chip-tag {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #1E293B;
+}
+
+.chip-ok {
+    -fx-background-color: #DCFCE7;
+    -fx-text-fill: #166534;
+}
+
+.chip-mod {
+    -fx-background-color: #DBEAFE;
+    -fx-text-fill: #1E40AF;
+}
+
+/* ----- Caja del total ----- */
+.caja-total {
+    -fx-background-color: #EFF4FF;
+    -fx-background-radius: 10;
+    -fx-padding: 16;
+    -fx-spacing: 8;
+}
+
+.total-texto {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1D4ED8;
+}
+
+.nota {
+    -fx-background-color: #EFF4FF;
+    -fx-background-radius: 10;
+    -fx-padding: 12 14 12 14;
+    -fx-text-fill: #1E293B;
+}
+
+.resumen-encabezado {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #475569;
+}
+
+.resumen-clave {
+    -fx-text-fill: #475569;
+}
+
+.resumen-ahora {
+    -fx-text-fill: #1D4ED8;
+    -fx-font-weight: bold;
+}
+
+/* ----- Botones ----- */
+.btn {
+    -fx-background-color: #2563EB;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-pref-height: 38;
+    -fx-padding: 0 18 0 18;
+    -fx-cursor: hand;
+}
+
+.btn:hover {
+    -fx-background-color: #1D4ED8;
+}
+
+.btn:disabled {
+    -fx-opacity: 1;
+    -fx-background-color: #F1F5F9;
+    -fx-text-fill: #64748B;
+}
+
+.btn-sec {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #1E293B;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 8;
+}
+
+.btn-sec:hover {
+    -fx-background-color: #F1F5F9;
+}
+
+.btn-del {
+    -fx-background-color: #DC2626;
+}
+
+.btn-del:hover {
+    -fx-background-color: #B91C1C;
+}
+
+.btn-spin {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #1E293B;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-font-size: 18px;
+    -fx-pref-width: 40;
+    -fx-pref-height: 40;
+    -fx-padding: 0;
+    -fx-cursor: hand;
+}
+
+/* ----- Campos de texto y combos ----- */
+.text-field, .combo-box {
+    -fx-pref-height: 40;
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 8;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 8;
+    -fx-text-fill: #1E293B;
+}
+
+.text-field:focused, .combo-box:focused {
+    -fx-border-color: #2563EB;
+}
+
+.solo-lectura {
+    -fx-background-color: #F8FAFC;
+    -fx-text-fill: #64748B;
+}
+
+/* ----- Ventana de confirmación (Alert de Cancelar / Eliminar) ----- */
+.dialogo {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12;
+    -fx-border-color: #E2E8F0;
+    -fx-border-radius: 12;
+    -fx-padding: 22;
+    -fx-pref-width: 420;
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 14px;
+}
+
+.dialogo .header-panel {
+    -fx-background-color: transparent;
+    -fx-padding: 0 0 10 0;
+}
+
+.dialogo .header-panel .label {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1E293B;
+}
+
+.dialogo > .content.label {
+    -fx-text-fill: #475569;
+    -fx-padding: 0 0 12 0;
+    -fx-line-spacing: 3;
+}
+
+.dialogo .button-bar {
+    -fx-padding: 18 0 0 0;
+}
+
+.dialogo .button-bar .container {
+    -fx-padding: 0;
+}
+
+.dialogo .button-bar .button {
+    -fx-min-height: 40;
+    -fx-pref-height: 40;
+    -fx-padding: 0 18 0 18;
+}
+
+/* ----- Tablas ----- */
+.table-view {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E2E8F0;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+    -fx-padding: 0;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #F8FAFC;
+    -fx-background-radius: 12 12 0 0;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent #E2E8F0 transparent;
+    -fx-pref-height: 40;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #475569;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 0 0 0 8;
+}
+
+.table-view .filler {
+    -fx-background-color: transparent;
+}
+
+.table-row-cell {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: transparent transparent #EEF2F7 transparent;
+    -fx-cell-size: 46;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #EFF4FF;
+}
+
+.table-cell {
+    -fx-padding: 0 0 0 16;
+    -fx-alignment: CENTER_LEFT;
+    -fx-text-fill: #1E293B;
+}
+
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: #1E293B;
+}
